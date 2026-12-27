@@ -4,17 +4,19 @@ export default function DarkFinal({
   text,
   ctaHref,
   ctaLabel = "Falar no WhatsApp",
+  eyebrow = "Bora vender mais",
 }: {
   title: string;
   text: string;
   ctaHref: string;
   ctaLabel?: string;
+  eyebrow?: string;
 }) {
   return (
     <section className="darkfinal">
       <div className="wrap" style={{ padding: "76px 40px" }}>
         <p className="sec-ey" style={{ textAlign: "center", color: "#ffb488" }}>
-          Bora vender mais
+          {eyebrow}
         </p>
         <h2>{title}</h2>
         <p>{text}</p>

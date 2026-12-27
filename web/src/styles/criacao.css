@@ -1,0 +1,212 @@
+/* Páginas de criação: loja virtual e sites/landing pages. Tudo com prefixo .lv pra não vazar pras outras. */
+.lv{--out:cubic-bezier(.23,1,.32,1);--link:#b8431a}
+.lv ::selection{background:var(--orange);color:#fff}
+.lv :is(a,button,summary):focus-visible{outline:3px solid var(--orange);outline-offset:4px;border-radius:6px}
+.lv main section{padding:92px 0}
+.lv h1,.lv h2,.lv h3{text-wrap:balance}
+.lv p{text-wrap:pretty}
+.lv h2{max-width:760px}
+.lv h3{font-weight:800;letter-spacing:-.01em}
+.lv .lead{max-width:65ch}
+.lv .btn{transition:transform .16s var(--out),background-color .16s}
+.lv .btn:active{transform:scale(.97)}
+.lv-link,.lv-formats a,.lv-faq p a{color:var(--link);font-weight:700;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.lv-link:hover,.lv-formats a:hover,.lv-faq p a:hover{text-decoration-thickness:2px}
+
+/* Hero */
+.lv .lv-hero{background:#17130f;padding:64px 0 88px;overflow:hidden}
+.lv-hero-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:56px;align-items:center}
+.lv .lv-hero h1{font-size:45px}
+
+/* Ilustração: rascunho -> loja pronta */
+.lv-mock{position:relative;padding:0 26px 72px 0}
+.lv-screen{position:relative;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 40px 70px -30px rgba(0,0,0,.8)}
+.lv-done{position:absolute;inset:0}
+.lv-store{background:#fff;color:var(--ink);padding:0 20px 24px;height:100%}
+.lv-store-bar{display:flex;align-items:center;gap:18px;height:52px;font-size:12px;font-weight:600;color:var(--muted)}
+.lv-store-bar b{font-size:16px;font-weight:900;color:var(--ink);margin-right:auto;letter-spacing:-.02em}
+.lv-store-bar svg{width:20px;height:20px;fill:none;stroke:var(--ink);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.lv-store-banner{background:#f6dfc9;border-radius:10px;padding:26px 24px;display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+.lv-store-banner strong{font-size:23px;line-height:1.15;font-weight:800;letter-spacing:-.02em;max-width:240px}
+.lv-store-banner i{font-style:normal;font-size:12px;font-weight:700;color:#fff;background:var(--ink);padding:9px 15px;border-radius:7px}
+.lv-store-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.lv-store-grid .ph{background:#faf3ea;border-radius:9px;padding:14%;margin-bottom:9px}
+.lv-store-grid .ph svg{display:block;width:100%}
+.lv-store-grid span,.lv-store-grid b{display:block;width:fit-content;font-size:12px;line-height:1.45}
+.lv-store-grid span{color:var(--muted)}
+.lv-store-grid b{font-size:13.5px;font-variant-numeric:tabular-nums}
+/* Rascunho: mesma geometria, só contorno a lápis */
+.sketch .lv-store{background:#fbf8f2}
+.sketch :is(b,span,strong,i){color:transparent!important;background:#e6ddd0!important;border-radius:4px}
+.sketch .lv-store-bar svg{stroke:#a99c8c}
+.sketch .lv-store-banner,.sketch .ph,.sketch .lv-lp-top,.sketch .lv-lp-form,.sketch .lv-lp-form em{background:none;outline:1.5px dashed #a99c8c;outline-offset:-1.5px}
+.sketch .ph svg{visibility:hidden}
+.sketch .lv-lp-form em{color:transparent}
+.sketch .lv-lp-row svg{stroke:#a99c8c}
+
+.lv-phone{position:absolute;right:0;bottom:0;width:196px;background:#fff;color:var(--ink);border:6px solid #2b251f;border-radius:26px;padding:20px 14px 16px;font-size:12px;box-shadow:0 30px 50px -20px rgba(0,0,0,.65)}
+.lv-phone strong{display:block;font-size:14px;font-weight:800;margin-bottom:10px}
+.lv-phone .row{display:flex;justify-content:space-between;gap:6px;padding:10px 0;border-top:1px solid var(--line);white-space:nowrap;font-size:11px;font-variant-numeric:tabular-nums}
+.lv-phone .pay{border:1px solid var(--line);border-radius:8px;padding:9px 10px;margin-top:6px;font-weight:600;color:var(--muted)}
+.lv-phone .pay.on{border-color:var(--orange);color:var(--ink);background:#fff4ee}
+.lv-phone .go{margin-top:12px;background:var(--orange);color:#fff;font-weight:700;text-align:center;border-radius:8px;padding:11px}
+
+.lv-phone .msg{width:fit-content;max-width:92%;background:#f3efe9;border-radius:4px 12px 12px;padding:9px 11px;margin-top:8px;line-height:1.4}
+.lv-phone .msg.me{margin-left:auto;background:#fde0d2;border-radius:12px 4px 12px 12px}
+
+/* Ilustração da landing page */
+.lv-lp-top{display:grid;grid-template-columns:1.25fr 1fr;gap:20px;align-items:center;background:#f3e4d6;border-radius:10px;padding:30px 22px}
+.lv-lp-top strong{display:block;font-size:24px;line-height:1.14;font-weight:800;letter-spacing:-.02em}
+.lv-lp-top span{display:block;width:fit-content;font-size:12.5px;margin-top:12px;color:var(--muted)}
+.lv-lp-form{background:#fff;border-radius:10px;padding:14px;display:grid;gap:8px;font-size:12px}
+.lv-lp-form em{font-style:normal;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:9px 10px}
+.lv-lp-form i{font-style:normal;font-weight:700;text-align:center;color:#fff;background:var(--orange);border-radius:6px;padding:10px 4px}
+.lv-lp-row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:26px 0 40px}
+.lv-lp-row svg{display:block;width:24px;height:24px;fill:none;stroke:var(--orange);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;margin-bottom:8px}
+.lv-lp-row b{display:block;width:fit-content;font-size:13px}
+
+/* Promoção */
+.lv-strip{display:block;background:var(--orange);color:var(--ink);text-align:center;font-size:16px;font-weight:500;padding:12px 20px}
+.lv-strip b{font-weight:800}
+.lv-strip u{margin-left:10px;font-weight:700;text-underline-offset:4px}
+.lv main .lv-promo-sec{padding:72px 0 0;scroll-margin-top:60px}
+.lv-promo{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:24px;background:var(--orange);border-radius:24px;padding:56px;overflow:hidden}
+.lv-promo h2{font-size:42px}
+.lv-promo p{font-size:19px;line-height:1.5;color:var(--ink);max-width:44ch}
+.lv-promo .btn{background:var(--ink);margin-top:28px;box-shadow:none}
+.lv-promo .btn:hover{background:#2e261f}
+.lv-promo .btn:focus-visible{outline-color:var(--ink)}
+.lv-price{position:relative;display:grid;place-items:center;min-height:300px}
+.lv-fire{position:absolute;left:-40px;top:-46px;width:calc(100% + 80px);height:calc(100% + 92px);fill:none;stroke-linecap:round}
+.lv-price p{position:relative;background:var(--ink);color:#fff;border-radius:20px;padding:24px 34px 28px;transform:rotate(-3deg);max-width:none}
+.lv-price span{display:block;font-size:20px;font-weight:600}
+.lv-price b{display:block;font-size:104px;line-height:.95;font-weight:900;letter-spacing:-.04em;white-space:nowrap}
+.lv-price small{font-size:36px;letter-spacing:-.02em;vertical-align:42px}
+
+/* Site ou landing page */
+.lv-formats{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:36px}
+.lv-formats article{background:var(--bg2);border-radius:18px;padding:40px}
+.lv-formats article:first-child{background:#fde9dd}
+.lv-formats svg{display:block;width:190px;fill:none;stroke:#8d8175;stroke-width:2;stroke-linecap:round;margin-bottom:28px}
+.lv-formats svg>rect:first-child{fill:#fff}
+.lv-formats svg .f{fill:var(--orange);stroke:none}
+.lv-formats h3{font-size:30px;letter-spacing:-.02em;margin-bottom:6px}
+.lv-formats :is(p,li){font-size:17px;line-height:1.55;color:var(--muted)}
+.lv-formats .who{color:var(--ink);font-weight:600;margin-bottom:10px}
+.lv-formats .when{color:var(--ink);font-weight:700;margin-top:22px}
+.lv-formats ul{padding-left:20px;margin-top:6px}
+.lv-formats li{padding:3px 0}
+.lv-formats li::marker{color:var(--orange)}
+.lv-formats a{display:inline-block;margin-top:20px;padding:6px 0}
+
+/* Anatomia da landing page: os números ligam o desenho à lista */
+.lv-anatomy{row-gap:28px;grid-template-rows:auto 1fr}
+.lv-anatomy h2{grid-column:2;margin:0}
+.lv-anatomy svg{grid-area:1/1/3/2;width:100%;max-width:400px;fill:none;stroke:#cfc4b7;stroke-width:6;stroke-linecap:round}
+.lv-anatomy svg .pg{fill:#fff;stroke:#e3dbd1;stroke-width:2}
+.lv-anatomy svg .soft{fill:#f3ebe1;stroke:none}
+.lv-anatomy svg .cta{fill:var(--orange);stroke:none}
+.lv-anatomy svg circle{fill:var(--ink);stroke:none}
+.lv-anatomy svg text{fill:#fff;stroke:none;font-size:17px;font-weight:800;text-anchor:middle}
+.lv-anatomy ol{list-style:none;counter-reset:a;grid-column:2}
+.lv-anatomy li{counter-increment:a;position:relative;padding:18px 0 18px 52px;border-top:1px solid var(--line)}
+.lv-anatomy li::before{content:counter(a);position:absolute;left:0;top:18px;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800;font-size:15px}
+.lv-anatomy h3{font-size:19px;margin-bottom:4px}
+.lv-anatomy p{font-size:17px;line-height:1.5;color:var(--muted)}
+
+/* Ligação loja virtual -> sites */
+.lv main .lv-cross{padding:64px 0}
+.lv-cross .wrap{display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap}
+.lv-cross h2{font-size:28px;max-width:560px;margin:0}
+
+/* Loja que perde venda x loja feita pela gente */
+.lv-fixes{width:100%;border-collapse:collapse;margin-top:40px;font-size:18px;line-height:1.4;text-align:left}
+.lv-fixes th{font-size:16px;font-weight:700;padding:0 24px 14px 0}
+.lv-fixes td{width:50%;padding:20px 24px 20px 0;border-top:1px solid var(--line);color:var(--muted);vertical-align:top}
+.lv-fixes td+td{color:var(--ink);font-weight:600;padding-left:36px;position:relative}
+.lv-fixes th+th{padding-left:36px}
+.lv-fixes svg{position:absolute;left:0;top:21px;width:22px;height:22px;fill:none;stroke:var(--orange);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+
+/* Etapas */
+.lv-steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);margin-top:44px}
+.lv-steps li{counter-increment:s;position:relative;padding-right:30px}
+.lv-steps li::before{content:counter(s);position:relative;z-index:1;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800;font-size:17px;margin-bottom:22px}
+.lv-steps li:last-child::before{background:var(--orange)}
+.lv-steps li:not(:last-child)::after{content:"";position:absolute;left:44px;right:0;top:21px;height:2px;background:#e3dbd1}
+.lv-steps h3{font-size:20px;margin-bottom:8px}
+.lv-steps p{font-size:17px;line-height:1.55;color:var(--muted)}
+
+/* Título à esquerda, conteúdo à direita */
+.lv-split{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:72px;align-items:start}
+.lv-split h2{font-size:38px}
+.lv-included{display:grid;grid-template-columns:1fr 1fr;gap:40px 36px}
+.lv-included dt{font-size:20px;font-weight:800;padding-bottom:12px;border-bottom:2px solid var(--ink)}
+.lv-included dd{font-size:17px;line-height:1.4;color:var(--muted);padding:12px 0;border-bottom:1px solid var(--line)}
+
+/* Seção em cor cheia, no âmbar do logo, pra quebrar a sequência de fundos claros */
+.lv-amber{background:#f5a63d}
+.lv-amber :is(.lead,dd){color:var(--ink)}
+.lv-amber dd{font-weight:500;border-color:rgba(25,21,18,.24)}
+
+/* Depoimentos */
+.lv-quotes{display:grid;grid-template-columns:1.4fr 1fr;gap:44px 72px;margin-top:40px;align-items:end}
+.lv-quotes figure:only-child{grid-column:1/-1;max-width:900px}
+.lv-quotes blockquote{font-size:18px;line-height:1.55;color:var(--ink);font-weight:500}
+.lv-quotes figure:first-child blockquote{font-size:29px;line-height:1.32;font-weight:700;letter-spacing:-.015em}
+.lv-quotes figcaption{margin-top:18px;font-size:15px;color:var(--muted)}
+.lv-quotes figcaption b{display:block;font-size:16px;color:var(--ink)}
+
+/* Perguntas */
+.lv-faq details{border-bottom:1px solid var(--line)}
+.lv-faq details:first-child{border-top:1px solid var(--line)}
+.lv-faq summary{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font-size:18px;font-weight:700;cursor:pointer;list-style:none}
+.lv-faq summary::-webkit-details-marker{display:none}
+.lv-faq svg{flex:none;width:22px;height:22px;fill:none;stroke:var(--orange);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s var(--out)}
+.lv-faq details[open] svg{transform:rotate(180deg)}
+.lv-faq p{padding:0 40px 24px 0;font-size:17px;line-height:1.6;color:var(--muted)}
+
+@media(max-width:900px){
+ .lv main section{padding:64px 0}
+ .lv .lv-hero{padding:40px 0 60px}
+ .lv .lv-hero h1{font-size:34px}
+ .lv-hero-in,.lv-split,.lv-formats,.lv-quotes,.lv-steps,.lv-promo{grid-template-columns:minmax(0,1fr)}
+ .lv-hero-in{gap:44px}
+ .lv-split{gap:32px}
+ .lv-split h2{font-size:32px}
+ .lv-anatomy :is(h2,svg,ol){grid-area:auto}
+ .lv-promo{padding:40px 28px}
+ .lv-promo h2{font-size:32px}
+ .lv-cross h2{font-size:25px}
+ .lv-quotes figure:first-child blockquote{font-size:23px}
+ .lv-steps li{padding:0 0 32px 64px}
+ .lv-steps li:last-child{padding-bottom:0}
+ .lv-steps li::before{position:absolute;left:0;top:0;margin:0}
+ .lv-steps li:not(:last-child)::after{left:21px;right:auto;top:44px;bottom:0;width:2px;height:auto}
+ .lv-steps h3{padding-top:9px}
+}
+@media(max-width:560px){
+ .lv-mock{padding:0 0 70px}
+ .lv-store{padding:0 14px 18px}
+ .lv-store-bar span{display:none}
+ .lv-store-banner{padding:20px 18px}
+ .lv-store-banner strong{font-size:19px}
+ .lv-store-grid{gap:10px}
+ .lv-store-grid span{font-size:11px;white-space:nowrap}
+ .lv-phone{width:172px;right:-6px}
+ .lv-formats article{padding:28px 24px}
+ .lv-price b{font-size:84px}
+ .lv-price small{font-size:30px;vertical-align:33px}
+ .lv-promo .btn{padding:16px 18px;font-size:16px;justify-content:center;text-align:center}
+ .lv-lp-top{grid-template-columns:1fr;padding:20px 18px}
+ .lv-lp-row{padding:20px 0 60px;gap:8px}
+ .lv-lp-row b{font-size:11.5px;line-height:1.3}
+ .lv-strip{font-size:14px;padding:12px 6px}
+ .lv-strip u{display:none}
+ .lv-included{grid-template-columns:1fr;gap:32px}
+ .lv-fixes thead{display:none}
+ .lv-fixes td{display:block;width:auto;padding:18px 0 4px}
+ .lv-fixes td:first-child::before{content:"Problema: ";font-weight:700;color:var(--ink)}
+ .lv-fixes td+td{border-top:0;padding:4px 0 18px 32px}
+ .lv-fixes svg{top:5px}
+}
+@media(prefers-reduced-motion:reduce){.lv .btn,.lv-faq svg{transition:none}}

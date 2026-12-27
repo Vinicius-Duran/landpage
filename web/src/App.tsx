@@ -6,6 +6,7 @@ import ServicoEmailMarketing from "./pages/ServicoEmailMarketing";
 import ServicoLojaVirtual from "./pages/ServicoLojaVirtual";
 import ServicoMidiaSocial from "./pages/ServicoMidiaSocial";
 import ServicoSeo from "./pages/ServicoSeo";
+import ServicoSites from "./pages/ServicoSites";
 import ServicoTrafegoPago from "./pages/ServicoTrafegoPago";
 
 export default function App() {
@@ -18,6 +19,7 @@ export default function App() {
         <Route path="/servico-trafego-pago" element={<ServicoTrafegoPago />} />
         <Route path="/servico-email-marketing" element={<ServicoEmailMarketing />} />
         <Route path="/servico-loja-virtual" element={<ServicoLojaVirtual />} />
+        <Route path="/servico-sites-landing-pages" element={<ServicoSites />} />
         <Route path="/servico-seo" element={<ServicoSeo />} />
         <Route path="/servico-midia-social" element={<ServicoMidiaSocial />} />
       </Routes>

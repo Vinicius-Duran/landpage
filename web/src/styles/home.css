@@ -48,7 +48,7 @@
 .svcover .svc:nth-child(3n)::after{display:none}
 .svcover .svc:last-child::after{display:none}
 .svc-link{display:inline-flex;margin-top:18px;font-weight:700;font-size:15px;color:var(--orange);letter-spacing:.01em}
-.svc-all{background:linear-gradient(160deg,rgba(249,98,50,.14),rgba(242,155,48,.06));border-color:rgba(249,98,50,.35);display:flex;flex-direction:column;justify-content:center}
+.svc-all{grid-column:1/-1;background:linear-gradient(160deg,rgba(249,98,50,.14),rgba(242,155,48,.06));border-color:rgba(249,98,50,.35);display:flex;flex-direction:column;justify-content:center}
 .svc-all h3{font-size:24px}
 .svc-all p{color:var(--muted)}
 

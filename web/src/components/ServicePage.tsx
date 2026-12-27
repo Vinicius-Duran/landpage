@@ -26,8 +26,6 @@ export type ServicePageData = {
   };
   problem: { eyebrow: string; title: ReactNode; lead: ReactNode };
   what: { eyebrow: string; title: string; lead: string; cards: IconCard[] };
-  /** Bloco opcional de cards (usado só em "Loja virtual & sites"). */
-  extra?: { eyebrow: string; title: string; cards: IconCard[] };
   how: { eyebrow: string; title: ReactNode; items: ReactNode[] };
   final: { title: string; text: string };
 };
@@ -46,9 +44,9 @@ function Cards({ cards }: { cards: IconCard[] }) {
   );
 }
 
-/** Estrutura comum às 5 páginas de serviço: hero → dor → o que fazemos → como → CTA. */
+/** Estrutura comum às páginas de serviço (loja virtual e sites têm layout próprio): hero → dor → o que fazemos → como → CTA. */
 export default function ServicePage({ data }: { data: ServicePageData }) {
-  const { whatsappHref, hero, problem, what, extra, how, final } = data;
+  const { whatsappHref, hero, problem, what, how, final } = data;
 
   return (
     <>
@@ -101,16 +99,6 @@ export default function ServicePage({ data }: { data: ServicePageData }) {
             <Cards cards={what.cards} />
           </div>
         </section>
-
-        {extra && (
-          <section>
-            <div className="wrap">
-              <p className="sec-ey">{extra.eyebrow}</p>
-              <h2>{extra.title}</h2>
-              <Cards cards={extra.cards} />
-            </div>
-          </section>
-        )}
 
         <section className="resultsec">
           <div className="wrap">
