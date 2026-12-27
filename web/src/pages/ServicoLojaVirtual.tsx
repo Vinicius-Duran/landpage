@@ -86,8 +86,8 @@ const data: ServicePageData = {
     ],
   },
   final: {
-    title: "Pronto pra tirar a sua loja do papel?",
-    text: "Me conta a sua ideia. Em uma conversa a gente já te mostra o caminho pra colocar a sua loja pra vender — sem compromisso.",
+    title: "Pronto pra tirar seu projeto do papel?",
+    text: "Me conta a sua ideia. Em uma conversa a gente já te mostra o caminho pra colocar a sua ideia pra rodar — sem compromisso.",
   },
 };
 
