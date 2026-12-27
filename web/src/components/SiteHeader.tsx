@@ -10,7 +10,8 @@ type Props = {
 const SERVICES = [
   { label: "Tráfego Pago", to: "/servico-trafego-pago" },
   { label: "Email Marketing e Fluxos", to: "/servico-email-marketing" },
-  { label: "Loja Virtual e Sites", to: "/servico-loja-virtual" },
+  { label: "Loja Virtual", to: "/servico-loja-virtual" },
+  { label: "Sites e Landing Pages", to: "/servico-sites-landing-pages" },
   { label: "SEO e Otimização", to: "/servico-seo" },
   { label: "Mídias Sociais", to: "/servico-midia-social" },
 ];

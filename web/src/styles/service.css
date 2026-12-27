@@ -1,4 +1,4 @@
-/* Estilos compartilhados pelas 5 páginas de serviço. */
+/* Estilos compartilhados pelas páginas de serviço. */
 
 /* Hero — a imagem/gradiente de cada serviço vem inline (ver data/servicePages.tsx) */
 .shero{position:relative;background-size:cover;background-position:center;color:#fff}
