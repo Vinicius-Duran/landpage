@@ -19,7 +19,7 @@ na página de loja virtual e, na sequência, pediu a página de sites separada; 
 
 ## Escolhas
 
-- **Paleta:** `#17130f` (hero e CTA final), `#ffffff`, `#faf7f3`, laranja `#F96232` e âmbar `#f5a63d` (seção "o que está incluso"). Vem da marca.
+- **Paleta:** `#17130f` (hero e CTA final), `#ffffff`, `#faf7f3`, laranja `#F96232` (botões, promoção e seção "o que está incluso"). Vem da marca.
 - **Tipografia:** Inter, já usada no site. Ênfase por peso e cor.
 - **Assinatura:** no hero, um rascunho em papel vira página pronta ("tirar do papel"). É a única animação da página (GSAP, `clip-path`/`transform`/`opacity`); sem JS ou com movimento reduzido aparece a versão pronta.
 - **Sem degradê decorativo** e sem grade de cards iguais.

@@ -23,7 +23,7 @@ export function Steps({ title, steps }: { title: string; steps: [string, string]
 
 export function Included({ title, lead, groups }: { title: string; lead: string; groups: [string, string[]][] }) {
   return (
-    <section className="lv-amber">
+    <section className="lv-color">
       <div className="wrap lv-split">
         <div>
           <h2>{title}</h2>
