@@ -143,10 +143,12 @@
 .lv-included dt{font-size:20px;font-weight:800;padding-bottom:12px;border-bottom:2px solid var(--ink)}
 .lv-included dd{font-size:17px;line-height:1.4;color:var(--muted);padding:12px 0;border-bottom:1px solid var(--line)}
 
-/* Seção em cor cheia, no laranja do site, pra quebrar a sequência de fundos claros */
-.lv-color{background:var(--orange)}
-.lv-color :is(.lead,dd){color:var(--ink)}
-.lv-color dd{font-weight:500;border-color:rgba(25,21,18,.24)}
+/* Seção escura com detalhes em branco e laranja, pra quebrar a sequência de fundos claros */
+.lv-color{background:#17130f}
+.lv-color :is(h2,dd){color:#fff}
+.lv-color .lead{color:#d9d2ca}
+.lv-color dt{color:var(--orange);border-color:var(--orange)}
+.lv-color dd{border-color:rgba(255,255,255,.18)}
 
 /* Depoimentos */
 .lv-quotes{display:grid;grid-template-columns:1.4fr 1fr;gap:44px 72px;margin-top:40px;align-items:end}
