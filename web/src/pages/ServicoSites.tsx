@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { Faq, Included, Quotes, Steps } from "../components/CreationSections";
 import DarkFinal from "../components/DarkFinal";
+import LandingExample from "../components/LandingExample";
 import LandingMockup from "../components/LandingMockup";
 import SiteFooter from "../components/SiteFooter";
 import SiteHeader from "../components/SiteHeader";
@@ -216,23 +217,7 @@ export default function ServicoSites() {
         <section className="problem">
           <div className="wrap lv-split lv-anatomy">
             <h2>O que faz uma landing page converter.</h2>
-            <svg viewBox="0 0 400 520" aria-hidden="true">
-              <rect className="pg" x="1" y="1" width="398" height="518" rx="16" />
-              <path d="M70 54h240M70 80h180" strokeWidth="12" />
-              <rect className="soft" x="70" y="120" width="290" height="110" rx="10" />
-              <path d="M70 268h80M70 286h60M175 268h80M175 286h60M280 268h80M280 286h60" />
-              <rect className="soft" x="70" y="312" width="290" height="46" rx="8" />
-              <rect className="cta" x="110" y="392" width="210" height="46" rx="10" />
-              <path d="M70 490v-14M88 490v-22M106 490v-32" strokeWidth="9" />
-              {[67, 175, 300, 415, 474].map((y, i) => (
-                <g key={y}>
-                  <circle cx="34" cy={y} r="17" />
-                  <text x="34" y={y + 6}>
-                    {i + 1}
-                  </text>
-                </g>
-              ))}
-            </svg>
+            <LandingExample />
             <ol>
               {ANATOMY.map(([name, text]) => (
                 <li key={name}>
